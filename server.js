@@ -11,7 +11,7 @@ app.listen(port, function () {
 });
 
 app.get('/', function (req, res) {
-    res.send("hello world");
+    res.send("Inventario de Repuestos para Moto");
 });
 
 app.use('/api', api);
